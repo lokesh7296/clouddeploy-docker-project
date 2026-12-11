@@ -19,7 +19,7 @@ jobs:
 
       - name: Test Docker container
         run: |
-          docker run -d -p 8080:80 --name test-app clouddeploy-pro
+          docker run -d -p 8080:8080 --name test-app clouddeploy-pro
           sleep 5
           curl --fail http://localhost:8080
           docker stop test-app
